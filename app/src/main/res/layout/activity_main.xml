@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:context=".MainActivity">
+
+    <Button
+            android:id="@+id/start_session_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Session"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="50dp"/>
+
+    <Button
+            android:id="@+id/view_resources_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Resources"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/start_session_button"
+            android:layout_marginTop="20dp"/>
+
+    <Button
+            android:id="@+id/view_quotes_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Quotes"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/view_resources_button"
+            android:layout_marginTop="20dp"/>
+
+    <Button
+            android:id="@+id/view_calendar_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Calendar"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/view_quotes_button"
+            android:layout_marginTop="20dp"/>
+
+    <TextView
+            android:id="@+id/quote_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome! Here's a motivational quote for you:"
+            android:textSize="16sp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/view_calendar_button"
+            android:layout_marginTop="30dp"
+            android:padding="16dp"/>
+
+    <TextView
+            android:id="@+id/random_quote_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quote goes here"
+            android:textSize="18sp"
+            android:textStyle="italic"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/quote_text_view"
+            android:layout_marginTop="10dp"
+            android:padding="16dp"/>
+</RelativeLayout>

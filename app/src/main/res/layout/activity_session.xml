@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <!-- Заголовок страницы -->
+    <TextView
+        android:id="@+id/text_session_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Session Page"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Подзаголовок с ключевыми словами -->
+    <TextView
+        android:id="@+id/text_session_keywords"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Keywords: Training, meditation, exercise"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/text_session_title"
+        android:layout_marginTop="16dp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Поле ввода -->
+    <EditText
+        android:id="@+id/edit_start_session"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/text_session_keywords"
+        android:layout_marginTop="24dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Start session"
+        android:padding="12dp" />
+
+    <!-- Фиолетовая кнопка Start session -->
+    <Button
+        android:id="@+id/button_start_session"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/edit_start_session"
+        android:layout_marginTop="24dp"
+        android:background="#8000CC"
+        android:text="START SESSION"
+        android:textAllCaps="true"
+        android:textColor="@android:color/white" />
+
+    <!-- Подзаголовок Session/Subtitle -->
+    <TextView
+        android:id="@+id/text_session_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Session/Subtitle"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_below="@id/button_start_session"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Синяя кнопка Return -->
+    <Button
+        android:id="@+id/button_return_session"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/text_session_subtitle"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:text="RETURN"
+        android:textAllCaps="true"
+        android:background="#007ACC"
+        android:textColor="@android:color/white" />
+
+</RelativeLayout>

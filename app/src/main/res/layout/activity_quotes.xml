@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <!-- Заголовок страницы -->
+    <TextView
+        android:id="@+id/quotes_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Motivational Quotes"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:paddingBottom="8dp" />
+
+    <!-- Кнопка возврата -->
+    <Button
+        android:id="@+id/back_to_main_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back to Main"
+        android:layout_below="@id/quotes_title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:background="#007ACC"
+        android:textColor="@android:color/white"
+        android:padding="8dp" />
+
+    <!-- Список цитат с прокруткой -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/back_to_main_button"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Первая цитата -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#DDDDDD"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="Learn as if you will live forever, live like you will die tomorrow (c) Mahatma Gandhi"
+                android:textSize="16sp"
+                android:textColor="@android:color/black" />
+
+            <!-- Вторая цитата -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#DDDDDD"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="We cannot solve problems with the kind of thinking we employed when we came up with them (c) Albert Einstein"
+                android:textSize="16sp"
+                android:textColor="@android:color/black" />
+
+            <!-- Третья цитата -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#DDDDDD"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="Get a good idea and stay with it. Dog it, and work at it until it’s done right (c) Walt Disney"
+                android:textSize="16sp"
+                android:textColor="@android:color/black" />
+
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>
